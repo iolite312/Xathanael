@@ -72,7 +72,6 @@ in
     nemo-with-extensions
     file-roller
     pwvucontrol
-    headsetcontrol
     fastfetch
     filezilla
     proton-vpn

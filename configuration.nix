@@ -101,6 +101,7 @@
     rocmPackages.amdsmi
     traceroute
     ffmpeg_8-full
+    headsetcontrol
   ];
 
   xdg.portal = {
