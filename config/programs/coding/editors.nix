@@ -51,5 +51,6 @@
     nssTools
     kubernetes-helm
     krew
+    gh
   ];
 }
