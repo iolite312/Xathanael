@@ -9,6 +9,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP XDG_SESSION_TYPE HYPRLAND_INSTANCE_SIGNATURE")
     hl.exec_cmd("1password --silent")
     hl.exec_cmd("discord")
+    hl.exec_cmd("headsetcontrol -l 0")
 end)
 
 -------------------------------
