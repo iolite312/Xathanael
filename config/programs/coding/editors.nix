@@ -43,7 +43,6 @@
     insomnia
     ansible
     ansible-lint
-    ngrok
     air
     bruno
     openssl

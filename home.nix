@@ -86,7 +86,6 @@ in
     kdePackages.kdeconnect-kde
     libreoffice
     oversteer
-    solaar
     vlc
     qbittorrent
     xviewer
