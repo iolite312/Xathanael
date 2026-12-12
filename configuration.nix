@@ -29,6 +29,8 @@
 
   time.timeZone = "Europe/Amsterdam";
 
+  hardware.graphics.enable = true;
+
   programs.hyprland = {
     enable = true;
   };
@@ -77,6 +79,8 @@
     extraGroups = [
       "wheel"
       "docker"
+      "video"
+      "render"
     ];
     shell = pkgs.zsh;
     openssh.authorizedKeys.keys = [
@@ -167,6 +171,7 @@
       pango
       cairo
       libdrm
+      libgcc
       libgbm
       libxkbcommon
       libx11
