@@ -212,6 +212,7 @@
     XCURSOR_SIZE = "24";
     OLLAMA_HOST = "0.0.0.0";
     OLLAMA_CONTEXT_LENGTH = "64000";
+    PATH = "/home/iolite/.local/bin:$PATH";
   };
 
   services.openssh = {
