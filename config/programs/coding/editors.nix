@@ -30,14 +30,14 @@
   };
 
   home.packages = with pkgs; [
-    jetbrains.datagrip
-    jetbrains.goland
-    jetbrains.idea
-    jetbrains.phpstorm
-    jetbrains.pycharm
-    jetbrains.rider
-    jetbrains.rust-rover
-    jetbrains.webstorm
+    datagrip
+    goland
+    intellij-idea
+    phpstorm
+    pycharm
+    rider
+    rust-rover
+    webstorm
     nil
     nixfmt
     insomnia

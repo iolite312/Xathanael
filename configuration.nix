@@ -89,6 +89,11 @@
   };
   users.mutableUsers = true;
 
+  # ! Remove after Rider goes to 2026.3.0 in nixpkgs
+  nixpkgs.config.permittedInsecurePackages = [
+    "rider-2026.2.4"
+  ];
+
   environment.systemPackages = with pkgs; [
     nano
     wget
