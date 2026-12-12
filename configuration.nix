@@ -101,8 +101,6 @@
     cifs-utils
     efibootmgr
     cups-pk-helper
-    rocmPackages.rocminfo
-    rocmPackages.amdsmi
     traceroute
     ffmpeg_8-full
     headsetcontrol
