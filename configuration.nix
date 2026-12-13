@@ -266,23 +266,6 @@
     2020
   ];
 
-  fileSystems."/mnt/nas" = {
-    device = "//192.168.1.160/nas";
-    fsType = "cifs";
-    options =
-      let
-        # this line prevents hanging on network split
-        automount_opts = "x-systemd.automount,x-systemd.device-timeout=5s,x-systemd.mount-timeout=5s";
-
-      in
-      [
-        "${automount_opts},credentials=/home/iolite/smb-secrets"
-        "nofail"
-        "x-gvfs-show"
-        "uid=1000,gid=100"
-      ];
-  };
-
   fileSystems."/mnt/Big_D" = {
     device = "/dev/disk/by-uuid/be9ee9ea-b231-47f2-a4c6-a32662cd2f3f";
     fsType = "ext4";
