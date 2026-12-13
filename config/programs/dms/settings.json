@@ -644,6 +644,9 @@
   "dashOptions": {
     "media": {
       "titleFont": "ui"
+    },
+    "overview": {
+      "panelRows": 4
     }
   },
   "osdMediaPlaybackEnabled": false,
@@ -891,5 +894,42 @@
   "osdAlwaysShowValue": true,
   "wallpaperFillMode": "Fill",
   "matugenSpec": "2021",
-  "matugenSourceMode": "dominant"
+  "matugenSourceMode": "dominant",
+  "dashCards": [
+    {
+      "id": "clock",
+      "w": 2,
+      "h": 1,
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": "weather",
+      "w": 1,
+      "h": 1,
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": "calendar",
+      "w": 3,
+      "h": 3,
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": "media",
+      "w": 3,
+      "h": 3,
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "sysmon",
+      "w": 3,
+      "h": 1,
+      "col": 3,
+      "row": 3
+    }
+  ]
 }
