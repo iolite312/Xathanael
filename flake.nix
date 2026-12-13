@@ -30,6 +30,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    grub2-themes = {
+      url = "github:vinceliuice/grub2-themes";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     impurity.url = "github:outfoxxed/impurity.nix";
   };
 
@@ -39,6 +44,7 @@
       nixpkgs,
       home-manager,
       impurity,
+      grub2-themes,
       ...
     }@inputs:
     let
@@ -51,6 +57,7 @@
           system = "x86_64-linux";
           modules = [
             impurity.nixosModules.impurity
+            grub2-themes.nixosModules.default
             { impurity.configRoot = self; }
 
             ./configuration.nix

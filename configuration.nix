@@ -18,6 +18,13 @@
     device = "nodev";
     useOSProber = true;
   };
+  boot.loader.grub2-theme = {
+    enable = true;
+    theme = "vimix";
+    footer = true;
+    screen = "2k";
+    icon = "white";
+  };
 
   boot.kernel.sysctl."net.ipv4.ip_unprivileged_port_start" = 80;
 
