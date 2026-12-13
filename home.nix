@@ -95,6 +95,8 @@ in
     gnome-calculator
     ncdu
     tenacity
+    litellm
+    google-chrome
   ];
 
   # Force the dark color scheme and explicitly set GTK3 theme in dconf
