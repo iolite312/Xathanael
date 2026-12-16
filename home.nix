@@ -97,6 +97,7 @@ in
     tenacity
     litellm
     google-chrome
+    jq
   ];
 
   # Force the dark color scheme and explicitly set GTK3 theme in dconf
@@ -147,16 +148,5 @@ in
   xdg.configFile."hypr" = {
     source = impurity.link ./config/programs/hyprland;
     recursive = true;
-  };
-
-  xdg.configFile."mimeapps.list".force = true;
-
-  xdg.mimeApps = {
-    enable = true;
-    defaultApplications = {
-      "application/pdf" = "waterfox.desktop";
-      "x-scheme-handler/http" = "waterfox.desktop";
-      "x-scheme-handler/https" = "waterfox.desktop";
-    };
   };
 }
