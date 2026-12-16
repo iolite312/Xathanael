@@ -51,5 +51,6 @@
     kubernetes-helm
     krew
     gh
+    k6
   ];
 }
