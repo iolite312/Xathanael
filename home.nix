@@ -69,7 +69,9 @@ in
   home.packages = with pkgs; [
     libsForQt5.qt5ct
     qt6Packages.qt6ct
-    nemo-with-extensions
+    (nemo-with-extensions.override {
+      extensions = [ nemo-fileroller ];
+    })
     file-roller
     pwvucontrol
     fastfetch
