@@ -98,6 +98,7 @@ in
     litellm
     google-chrome
     jq
+    numbat
   ];
 
   # Force the dark color scheme and explicitly set GTK3 theme in dconf
@@ -117,6 +118,8 @@ in
     name = "Adwaita";
     size = 24;
   };
+
+  services.mpris-proxy.enable = true;
 
   gtk = {
     enable = true;

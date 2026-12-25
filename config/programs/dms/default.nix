@@ -24,6 +24,9 @@
       modernClock = {
         enable = true;
       };
+      calculator = {
+        enable = true;
+      };
     };
   };
 
