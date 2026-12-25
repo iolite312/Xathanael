@@ -38,6 +38,11 @@
 
   hardware.graphics.enable = true;
 
+  hardware.bluetooth = {
+    enable = true;
+    powerOnBoot = true;
+  };
+
   programs.hyprland = {
     enable = true;
   };
@@ -251,6 +256,8 @@
     pulse.enable = true;
     wireplumber.enable = true;
   };
+
+  services.blueman.enable = true;
 
   services.power-profiles-daemon.enable = true;
 
